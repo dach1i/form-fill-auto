@@ -21,7 +21,7 @@ st.title("🏗️ ყოველდღიური რეპორტის გ
 st.caption("სითი მოლი საბურთალო — სრული ავტომატიზაცია")
 
 # ==================== HARDCODED API KEY ====================
-HARDCODED_API_KEY = "AQ.Ab8RN6LV_EALv0omCQJpuODXs_L90cGgzwmYdNsC6YkQvLqzSg"
+HARDCODED_API_KEY = ""
 AUTOSAVE_FILE = "dpr_autosave.json"
 
 WEATHER_CONDITIONS = [
